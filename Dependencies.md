@@ -9,7 +9,7 @@ For example, the following block declares that your mod depends on a maven artif
 
 ```groovy
 dependencies {
-	compile "group:artifact:version"
+    compile "group:artifact:version"
 }
 ```
 
@@ -43,6 +43,6 @@ To package dependencies in your jar, simple add the following to your build.grad
 
 ```groovy
 jar {
-	from configurations.compile.collect { it.isDirectory() ? it : zipTree(it) }
+    from configurations.compile.collect { it.isDirectory() ? it : zipTree(it) }
 }
 ```
