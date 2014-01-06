@@ -1,5 +1,5 @@
-## Download Base Mod
-To get started, you should download the latest build of the Forge Base Mod.
+## Download forge-src
+To get started, you should download the latest build of forge-src.
 
 [Latest forge-src package](http://files.minecraftforge.net/)
 
