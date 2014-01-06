@@ -1,9 +1,9 @@
 ## Download Base Mod
-To get started, you should download the latest build of the Forge Base Mod.
+To get started, you should download the latest build of the Forge Source Package.
 
-[Latest Base Mod](http://files.minecraftforge.net/)
+[Latest Forge Source](http://files.minecraftforge.net/)
 
-Unzip the Base Mod to an empty directory
+Unzip the Forge Source Package to an empty directory
 
 ## Setting up a Development Environment
 
