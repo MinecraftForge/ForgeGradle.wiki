@@ -11,7 +11,7 @@ Unzip the Forge Source Package to an empty directory
 To build an IntelliJ Project for the Mod, execute the following command:
 
 ```bash
-./gradlew setupDevWorkspace idea
+./gradlew setupDecompWorkspace idea
 ```
 ### Eclipse Users
 To build a Eclipse Workspace for the Mod, execute the following command:
