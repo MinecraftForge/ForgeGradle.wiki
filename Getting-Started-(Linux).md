@@ -17,7 +17,7 @@ To build an IntelliJ Project for the Mod, execute the following command:
 To build a Eclipse Workspace for the Mod, execute the following command:
 
 ```bash
-./gradlew setupDevWorkspace eclipse
+./gradlew setupDecompWorkspace eclipse
 ```
 ## Building the Mod
 To build the mod, run the following command in a terminal:
