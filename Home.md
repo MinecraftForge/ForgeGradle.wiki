@@ -1,4 +1,4 @@
 Welcome to the Forge Gradle wiki! This is the main documentation of using the Forge Gradle system to build mods easily.
 
-[Getting Started on Windows](https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Windows))
-[Getting Started on Linux](https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Linux))
+- <a href="Getting-Started-(Windows)">Getting Started on Windows</a>
+- <a href="Getting-Started-(Linux)">Getting Started on Linux</a>
