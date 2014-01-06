@@ -2,3 +2,4 @@ Welcome to the Forge Gradle wiki! This is the main documentation of using the Fo
 
 - <a href="https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Windows)">Getting Started on Windows</a>
 - <a href="https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Linux)">Getting Started on Linux</a>
+- [Dependencies](https://github.com/MinecraftForge/ForgeGradle/wiki/Dependencies)
