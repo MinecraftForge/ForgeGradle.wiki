@@ -1,7 +1,7 @@
 ## Download Base Mod
 To get started, you should download the latest build of the Forge Base Mod.
 
-[Latest Base Mod](wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.7.2-10.12.0.993/forge-1.7.2-10.12.0.993-src.zip)
+[Latest Base Mod](http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.7.2-10.12.0.993/forge-1.7.2-10.12.0.993-src.zip)
 
 Unzip the Base Mod to an empty directory.
 
