@@ -3,7 +3,7 @@ To get started, you should download the latest build of forge-src.
 
 [Latest forge-src package](http://files.minecraftforge.net/)
 
-Unzip the Base Mod to an empty directory.
+Unzip the forge-src to an empty directory.
 
 ## Setting up a Development Environment
 
