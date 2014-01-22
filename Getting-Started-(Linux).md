@@ -1,4 +1,4 @@
-## Download Base Mod
+## Download Forge Source
 To get started, you should download the latest build of the Forge Source Package.
 
 [Latest Forge Source](http://files.minecraftforge.net/)
