@@ -12,7 +12,7 @@ Unzip the forge-src to an empty directory.
 To build a IntelliJ Project, run the following command in Command Prompt:
 
 ```bash
-gradlew setupDevWorkspace idea
+gradlew setupDecompWorkspace idea
 ```
 ### Eclipse Users
 To build a Eclipse Workspace, run the following command in Command Prompt:
