@@ -8,14 +8,14 @@ The following information will be needed in order to publish to CurseForge:
 2. Your CurseForge API key. This is a key that is tied to your account, rather than the project. You can generate an API key by going to <http://minecraft.curseforge.com/account> and clicking on `API Tokens`.
 
 ##Setting up your build.gradle
-1. Apply the curseforge plugin to your build.gradle by adding `apply plugin: 'curseforge'` <br>
+* Apply the curseforge plugin to your build.gradle by adding `apply plugin: 'curseforge'`
 The best place for this is right underneath the `apply plugin: 'forge'` line:
 ```java
 apply plugin: 'forge'
 apply plugin: 'curseforge'
 ```
 
-2. Add the following block somewhere underneath.
+* Add the following block somewhere underneath.
 ```groovy
 curse {
     projectId = '<Your CurseForge ID>'
