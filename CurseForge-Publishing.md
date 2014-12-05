@@ -9,7 +9,12 @@ The following information will be needed in order to publish to CurseForge:
 
 ##Setting up your build.gradle
 1. Apply the curseforge plugin to your build.gradle by adding `apply plugin: 'curseforge'` <br>
-The best place for this is right underneath the `apply plugin: 'forge'` line. 
+The best place for this is right underneath the `apply plugin: 'forge'` line:
+```java
+apply plugin: 'forge'
+apply plugin: 'curseforge'
+```
+
 2. Add the following block somewhere underneath.
 ```groovy
 curse {
