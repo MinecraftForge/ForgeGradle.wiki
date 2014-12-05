@@ -49,6 +49,9 @@ In order to keep some things private, like your `apiKey`, we can create a `gradl
 
 2. Creating a `gradle.properties` in the `.gradle` folder of your user home directory will cause all properties defined in it to apply to __All__ projects executed under your user account. On Linux/Mac this file is `~/.gradle/gradle.properties`. On Windows this file is `C:\Users\<USERNAME>\.gradle\gradle.properties`.
 
+It should be noted that the `gradle.properties` in your user home takes precedence over the one in the project directory. 
+
+
 Once you get that file setup, we need to add one line to it. 
 ```ini
 curseForgeApiKey=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
