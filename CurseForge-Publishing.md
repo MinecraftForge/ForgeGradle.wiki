@@ -30,6 +30,8 @@ The above properties are required, the following ones are optional.
 curse {
     artifact = file('some/other/file.jar')
     addGameVersion '1.7.10', '1.7.2'
+    additionalArtifact devJar
+    additionalArtifact "$project.buildDir/libs/A-Custom-File.txt"
 }
 ```
 
@@ -41,6 +43,7 @@ Let's talk about what each of these does.
 * `releaseType` This must be set to one of the following: `alpha`, `beta`, or `release`. This is used to tell end users how stable this file may be.
 * `artifact` This allows you to change what is published to curseforge. By default the main obfuscated jar is used.
 * `addGameVersion` This allows you to add extra compatible Minecraft versions. The one specified in your minecraft {} block is used by default.
+* `additionalArtifact` This allows you to publish additional files to CurseForge in the same build. Examples are: deobfuscated jars, source jars, changelog files, etc.
 
 ##Setting up a gradle.properties
 In order to keep some things private, like your `apiKey`, we can create a `gradle.properties` file in a couple of places:
