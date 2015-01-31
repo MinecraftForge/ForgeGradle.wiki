@@ -39,7 +39,7 @@ Let's talk about what each of these does.
 
 * `projectId` This is your CurseForge ID that we got from the URL above. <br>
 * `apiKey` We do not put the actual API Key here because it is private and should not be shared with anyone. If this build.gradle is published online somewhere, we need to make sure people can't see your API Key. Check the next section to see how to accomplish this.
-* `changelog` You can put a list of changes in this field if you wish, however leaving it as an empty string is just fine.
+* `changelog` You can put a list of changes in this field if you wish, however leaving it as an empty string is just fine. Check [here](https://gist.github.com/matthewprenger/e13d1a4e47ccb5c920a9) for a useful changelog script on Jenkins servers.
 * `releaseType` This must be set to one of the following: `alpha`, `beta`, or `release`. This is used to tell end users how stable this file may be.
 * `artifact` This allows you to change what is published to curseforge. By default the main obfuscated jar is used.
 * `addGameVersion` This allows you to add extra compatible Minecraft versions. The one specified in your minecraft {} block is used by default.
@@ -67,3 +67,6 @@ Also make sure that if you created this file in your project directory, that you
 To actually publish your build to CurseForge, all you need to do is run the gradle `curse` task:
 
 `gradlew(.bat) build curse`
+
+##Aditional Links
+[Jenkins Changelog Script](https://gist.github.com/matthewprenger/e13d1a4e47ccb5c920a9)
