@@ -47,7 +47,7 @@ Let's talk about what each of these does.
 * `apiKey` This is your key that authorizes you to publish files to your projects. __*We do not put the actual API Key here because it is private and should not be shared with anyone*__. If this build.gradle is published online somewhere, we need to make sure people can't see your API Key. Check the [next section](#setting-up-a-gradleproperties) to see how to accomplish this.
 * `releaseType` This must be set to one of the following: `alpha`, `beta`, or `release`. This is used to tell end users how stable this file may be. Only files marked as `relase` will be downloaded by the Curse Client.
 * `artifact` This allows you to change what is published to curseforge. By default the main obfuscated jar is used. This can be set to another task that produces an archive, a direct file reference, or a relative file reference.
-* `changelog` This is used to tell your uses what has changed since the last version. Check  [HERE](https://gist.github.com/matthewprenger/e13d1a4e47ccb5c920a9) for a useful changelog script on Jenkins servers.
+* `changelog` This is used to tell your users what has changed since the last version. Check  [HERE](https://gist.github.com/matthewprenger/e13d1a4e47ccb5c920a9) for a useful changelog script on Jenkins servers.
 * `addGameVersion` This allows you to add extra compatible Minecraft versions. The one specified in your `minecraft {}` block is used by default.
 * `additionalArtifact` This allows you to publish additional files to CurseForge in the same build. Examples are: deobfuscated jars, source jars, changelog files, etc. A single artifact can be specified, or a comma separated list of artifacts
 * `relatedProject` This allows you to specify another project on CurseForge that is 'related' to your file. You can specify just the project's slug (`relatedProject 'forgeservertools'`), and `requiredLibrary` will be used by default. This means the related project is __*required*__ for you file to work. Alternatively, you can use the following format to specify the relation type: `relatedProject 'forgeservertools': 'embeddedLibrary'`. This notation means that the related project is __*embedded*__ into this file.
@@ -75,6 +75,8 @@ curseForgeApiKey=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 
 Replace the X's with your actual CurseForge API Key. <br>
 Also make sure that if you created this file in your project directory, that you add it to your `.gitignore` file to make sure it stay's out of the Git repo.
+
+Any properties defined in these files can be referenced in your build.gradle like so: `project.curseForgeApiKey`
 
 ##Publishing
 To actually publish your build to CurseForge, all you need to do is run the gradle `curse` task:
