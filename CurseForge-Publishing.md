@@ -55,7 +55,7 @@ Let's talk about what each of these does.
         * `requiredLibrary` The project is __*required*__ for your file to operate correctly.
         * `embeddedLibrary` The project is __*embedded*__ into your file and doesn't need to be downloaded separately.
         * `optionalLibrary` The project will add functionality or features to your file, but isn't required.
-        * `tool` The project is a tool that can be used by your file.
+        * `tool` The project is a tool that can be used with your file.
         * `incompatible` The project is __not__ compatible with your file.
 
 ##Setting up a gradle.properties
