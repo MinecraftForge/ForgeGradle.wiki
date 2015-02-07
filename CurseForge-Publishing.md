@@ -40,6 +40,7 @@ curse {
 }
 ```
 
+#### What they do
 Let's talk about what each of these does.
 
 * `projectId` This is your CurseForge ID that we got from the URL above. <br>
