@@ -28,6 +28,7 @@ curse {
 The above properties are required, the following ones are optional.
 ```groovy
 curse {
+    displayName = 'MyFancyMod'
     artifact = file('some/other/file.jar')
     changelog = 'I made some changes!'
     addGameVersion '1.7.10', '1.7.2'
@@ -46,6 +47,7 @@ Let's talk about what each of these does.
 * `projectId` This is your CurseForge ID that we got from the URL above. <br>
 * `apiKey` This is your key that authorizes you to publish files to your projects. __*We do not put the actual API Key here because it is private and should not be shared with anyone*__. If this build.gradle is published online somewhere, we need to make sure people can't see your API Key. Check the [next section](#setting-up-a-gradleproperties) to see how to accomplish this.
 * `releaseType` This must be set to one of the following: `alpha`, `beta`, or `release`. This is used to tell end users how stable this file may be. Only files marked as `relase` will be downloaded by the Curse Client.
+* `displayName` This allows you to change the display name of the main artifact. The display name will be shown to end users instead of the file name.
 * `artifact` This allows you to change what is published to curseforge. By default the main obfuscated jar is used. This can be set to another task that produces an archive, a direct file reference, or a relative file reference.
 * `changelog` This is used to tell your users what has changed since the last version. Check  [HERE](https://gist.github.com/matthewprenger/e13d1a4e47ccb5c920a9) for a useful changelog script on Jenkins servers.
 * `addGameVersion` This allows you to add extra compatible Minecraft versions. The one specified in your `minecraft {}` block is used by default.
