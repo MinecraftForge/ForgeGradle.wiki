@@ -75,10 +75,20 @@ Once you get that file setup, we need to add one line to it.
 curseForgeApiKey=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 ```
 
-Replace the X's with your actual CurseForge API Key. <br>
+Replace the X's with your actual CurseForge API key. <br>
 Also make sure that if you created this file in your project directory, that you add it to your `.gitignore` file to make sure it stay's out of the Git repo.
 
-Any properties defined in these files can be referenced in your build.gradle like so: `project.curseForgeApiKey`
+Any properties defined in these files can be referenced in your build.gradle as a property of the `project` object, such as `project.curseForgeApiKey`.
+
+If you have machines or developers that don't have your CurseForge API key, you can check for the existence of the property and provide a default that won't work, but also won't break:
+
+```groovy
+curse {
+    projectId = '12345'
+    apiKey = project.hasProperty('curseForgeApiKey') ? project.curseForgeApiKey : ''
+    releaseType = 'alpha'
+}
+```
 
 ##Publishing
 To actually publish your build to CurseForge, all you need to do is run the gradle `curse` task:
