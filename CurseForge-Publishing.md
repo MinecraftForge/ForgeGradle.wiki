@@ -1,4 +1,7 @@
 ##About
+
+**As of ForgeGradle 2.0, CurseForge publishing has been moved to a separate plugin and can be found [HERE](https://github.com/matthewprenger/CurseGradle)**
+
 ForgeGradle has the ability to publish your mod to [CurseForge](http://minecraft.curseforge.com/) automatically on a build.
 
 ##Required Information
