@@ -1,6 +1,4 @@
-Welcome to the Forge Gradle wiki! This is the main documentation of using the Forge Gradle system to build mods easily.
+# What is ForgeGradle?
+ForgeGradle is a [Gradle](http://gradle.org/) plugin that enables developing Minecraft mods.
 
-- <a href="https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Windows)">Getting Started on Windows</a>
-- <a href="https://github.com/MinecraftForge/ForgeGradle/wiki/Getting-Started-(Linux)">Getting Started on Mac / Linux</a>
-- [Dependencies](https://github.com/MinecraftForge/ForgeGradle/wiki/Dependencies)
-- [CurseForge Publishing](https://github.com/MinecraftForge/ForgeGradle/wiki/CurseForge-Publishing)
+Check out the Quick Start guide [HERE](../Quick-Start)
