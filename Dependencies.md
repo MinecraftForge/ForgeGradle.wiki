@@ -46,3 +46,29 @@ jar {
     from configurations.compile.collect { it.isDirectory() ? it : zipTree(it) }
 }
 ```
+
+WARNING: As of gradle 2.5+ modifying configurations after resolving is deprecated. The correct way to do it is to add a separate configuration and embed deps from that configuration.
+
+```groovy
+//Add "embedded" configuration
+configurations {
+    embedded
+}
+// Define a method to add deps to both configurations
+void embed(config){
+    dependencies.compile config
+    dependencies.embedded config
+}
+
+// Add dependencies using the method declared
+dependencies {
+    embed 'my:awesome.dep:1.0'
+    //You can also depend on some jar and not embed it
+    compile 'some.mod:api:1.0'
+}
+
+//Add dependencies to the JAR
+jar {
+    from configurations.embedded.collect { it.isDirectory() ? it : zipTree(it) }
+}
+```
