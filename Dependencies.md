@@ -39,7 +39,7 @@ compile files("path/to/file.jar")
 
 WARNING: It is not recommended that Forge Mods include dependencies in the mod file due to possible class conflicts with other mods.
 
-To package dependencies in your jar, simple add the following to your build.gradle:
+To package dependencies in your jar, simply add the following to your build.gradle:
 
 ```groovy
 //Add "embedded" configuration
