@@ -1,6 +1,6 @@
 Gradle has amazing dependency support, here is how you can use it for your mod.
 
-It is recommended that you also read the [Gradle Dependency Management](http://www.gradle.org/docs/current/userguide/dependency_management.html) guide.
+It is recommended that you also read the [Gradle Dependency Management](https://www.gradle.org/docs/current/userguide/dependency_management.html) guide.
 
 ## dependencies block
 Gradle has a specific section where you declare your dependencies.
@@ -42,7 +42,7 @@ WARNING: It is not recommended that Forge Mods include dependencies in the mod f
 To package dependencies in your jar, simply add the following to your build.gradle:
 
 ```groovy
-//Add "embedded" configuration
+// Add "embedded" configuration
 configurations {
     embed
     compile.extendsFrom(embed)
@@ -55,7 +55,7 @@ dependencies {
     compile 'some.mod:api:1.0'
 }
 
-//Add dependencies to the JAR
+// Add dependencies to the JAR
 jar {
     from configurations.embed.collect { it.isDirectory() ? it : zipTree(it) }
 }
