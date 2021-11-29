@@ -1,4 +1,6 @@
 # What is ForgeGradle?
-ForgeGradle is a [Gradle](http://gradle.org/) plugin that enables developing Minecraft mods. This wiki documents the things that ForgeGradle adds. For documentation on Gradle itself, checkout the Gradle User Guide [HERE](https://docs.gradle.org/current/userguide/userguide.html)
 
-Check out the Quick Start guide [HERE](./Quick-Start)
+ForgeGradle is a [Gradle][gradle] plugin empowering the development of mods using the [Minecraft Forge modding API][minecraftforge], and the development of the Minecraft Forge project itself.
+
+[gradle]: http://gradle.org/
+[minecraftforge]: https://github.com/MinecraftForge/MinecraftForge
