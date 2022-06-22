@@ -1,4 +1,10 @@
-Run Configurations can be created and modified in the `minecraft.runs` block. A run configuration needs a name and needs to be configured in order to properly work:
+ForgeGradle can be configured in the `minecraft` block.
+## Access Transfomers
+Access transformers can be configured using `minecraft.accessTransformers.from(<file>)`. Note that currently, only ATs located at `META-INF/accesstransfomer.cfg` will be loaded by Forge in production.
+## Mappings
+The mappings your project uses can be configured using `minecraft.mappings channel: mappingsChannel, version: mappingsVersion`. By default, FG adds the `official` channel and the `snapshot` and `stable` MCP channels.
+## Run Configurations 
+Run configurations can be created and modified in the `minecraft.runs` block. A run configuration needs a name and needs to be configured in order to properly work:
 ```gradle
 minecraft.runs {
   client { // Creates a new run configuration with the name 'client'
@@ -9,7 +15,7 @@ minecraft.runs {
 }
 ```
 Configurations can also be configured in bulk using`all` or `configureEach` in the runs block.
-## Properties
+### Properties
 A run configuration has multiple properties that can be configured:
 ```gradle
 minecraft.runs.client {
