@@ -1,7 +1,7 @@
 Before continuing, it is recommended that you read the [Gradle Dependency Management](https://www.gradle.org/docs/current/userguide/dependency_management.html) guide.
 
 ## Mod dependencies
-In a dev environment, Minecraft is deobfuscated. And as mod jar are reobfuscated for production, mods added in the `mods` folder or using a normal `implementation 'x:y:1.0'` won't work. In order to add a mod dependency to your workspace, ForgeGradle needs to deobfuscate it. That is done using `fg.deobf`:
+In a dev environment, Minecraft is deobfuscated. And as mod jars are reobfuscated for production, mods added in the `mods` folder or using a normal `implementation 'x:y:1.0'` won't work. In order to add a mod dependency to your workspace, ForgeGradle needs to deobfuscate it. That is done using `fg.deobf`:
 ```gradle
 dependencies {
   // Assuming com.example:example are the maven coordinates of a mod:
