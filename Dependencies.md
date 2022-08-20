@@ -27,33 +27,22 @@ dependencies {
 ## Non-Minecraft dependencies
 Note: this guide only applies for Forge 1.17.1 (37.0.13) or higher.
 
-To configure your Java libraries to be loaded by Forge, you must first add a configuration to hold them. We will name this configuration library. We also want to make sure that libraries we put into library are detected by IDEs as normal dependencies. Finally, we want to tell ForgeGradle to apply our libraries to the game.
-All this can be done adding the following blocks in the `build.gradle`:
-```gradle
-configurations {
-    library // Create a new special configuration for your Java libraries
-    implementation.extendsFrom library
-}
-
-minecraft.runs.all {
-  // Tell forge to include your libraries in the classpath
-  lazyToken('minecraft_classpath') {
-    configurations.library.copyRecursive().resolve().collect { it.absolutePath }.join(File.pathSeparator)
-  }
-}
-```
-After having done the steps above, make sure to re-generate your runs! Now, a normal Java library can be added like so:
+To configure your Java libraries to be loaded by Forge, you must add them to the configuration named `minecraftLibrary`. This takes the place of `implementation` when declaring dependencies. Putting dependencies in this configuration will set them up to exist at compile time and runtime.
+A normal Java library can be added like so:
 ```gradle
 dependencies {
-  // We need to make sure that non-Minecraft libraries are added to the `library` configuration
-  library 'com.example:dummy-lib:1.0'
+  // We need to make sure that non-Minecraft libraries are added to the `minecraftLibrary` configuration
+  minecraftLibrary 'com.example:dummy-lib:1.0'
 }
 ```
-When using regular Java libraries not provided by Minecraft Forge, it is important to keep in mind that these libraries will disappear when you build your mod jar by default. This means the libraries will no longer exist when we try to use them from a normal Minecraft Forge installation. To fix this, you must set up shading. This can be done by using the `JarInJar` FG feature. See the guide [below](#Shading).
+
+After having done the steps above, make sure to re-generate your runs!
+
+When using regular Java libraries not provided by Minecraft Forge, it is important to keep in mind that these libraries will disappear when you build your mod jar by default. This means the libraries will no longer exist when using them from a normal Minecraft Forge installation. To fix this, you must set up shading or Jar-in-Jar.
 ## Shading
-Sometimes, you may want to include an external dependency in your mod. This can be achieved using [the Gradle Shadow plugin](https://imperceptiblethoughts.com/shadow/getting-started/) or, if you're on a modern Forge version (1.19+), using the JarInJar feature, as explained [below](#JarInJar).
-## JarInJar  
-Jar-In-Jar is first and foremost a way to load dependencies for mods, from the jars of the mods. To achieve this it looks for a file called: `META-INF/jarjar/metadata.json`. If you are interested in the format of this file, see the following section of the JarJar library which we expose: [JarJar Library - Metadata Source](https://github.com/MinecraftForge/JarJar/tree/main/src/main/java/net/minecraftforge/jarjar/metadata).  
+Sometimes, you may want to include an external dependency in your mod. This can be achieved using [the Gradle Shadow plugin](https://imperceptiblethoughts.com/shadow/getting-started/) or, if you're on a modern Forge version (1.18.2+), using the Jar-in-Jar feature, as explained [below](#Jar-in-Jar).
+## Jar-in-Jar  
+Jar-in-Jar is first and foremost a way to load dependencies for mods, from the jars of the mods. To achieve this it looks for a file called: `META-INF/jarjar/metadata.json`. If you are interested in the format of this file, see the following section of the JarJar library which we expose: [JarJar Library - Metadata Source](https://github.com/MinecraftForge/JarJar/tree/main/src/main/java/net/minecraftforge/jarjar/metadata).  
 Jar-In-Jar is a completely optional system. To enable it, you need to call `jarJar.enable()` anywhere in your buildscript. By default, this will include all the dependencies in the `jarjar` configuration into the task output of the `jarJar` task. Note: The task jarJar is not accessible via the `jarJar` statement, since this references the project extension to manage Jar-In-Jar. If you need to modify the task use: `tasks.jarJar.configure { ... }`.
 ### Using the runtime dependencies
 To include the runtime dependencies of your mod, you can invoke `jarJar.fromRuntimeConfiguration()` which will include the dependencies thatare found at the runtime. If you use this, it is highly suggested to include a dependency filter, otherwise, single dependency, including Minecraft, Forge, and their dependencies are included as well.
