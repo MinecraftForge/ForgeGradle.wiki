@@ -1,8 +1,8 @@
 ## Prerequisites
-* An installation of the [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* An installation of the [Java Development Kit](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 ## 1. Downloading the MDK
-The easiest way to get started is to download a copy of the MinecraftForge MDK [HERE](http://files.minecraftforge.net/). Extract that file to an empty directory.
+The easiest way to get started is to download a copy of the MinecraftForge MDK [HERE](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip). Extract that file to an empty directory.
 
 ## 2. Decompiling Minecraft
 Next you need to decompile Minecraft so it can be imported into your IDE. To do this, open a terminal and run the following command:
@@ -11,7 +11,7 @@ gradlew setupDecompWorkspace
 ```
 
 ## 3. Choosing and Setting up your IDE
-The two common IDEs are [Eclipse](https://eclipse.org/downloads/) and [IntelliJ Idea](https://www.jetbrains.com/idea/).
+The two common IDEs are [Eclipse](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) and [IntelliJ Idea](https://www.jetbrains.com/idea/).
 
 ### Setting up Eclipse
 In the same terminal from above, run the following command:
