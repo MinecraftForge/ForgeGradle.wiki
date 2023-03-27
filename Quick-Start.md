@@ -11,7 +11,7 @@ gradlew setupDecompWorkspace
 ```
 
 ## 3. Choosing and Setting up your IDE
-The two common IDEs are [Eclipse](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) and [IntelliJ Idea](https://www.jetbrains.com/idea/).
+The two common IDEs are [Eclipse](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) and [IntelliJ Idea](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
 
 ### Setting up Eclipse
 In the same terminal from above, run the following command:
